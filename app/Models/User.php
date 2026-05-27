@@ -33,4 +33,14 @@ class User extends Authenticatable implements PasskeyUser
             'two_factor_confirmed_at' => 'datetime',
         ];
     }
+
+    public function talks()
+    {
+        return $this->hasMany(Talk::class);
+    }
+
+    public function bios()
+    {
+        return $this->hasMany(Bios::class);
+    }
 }
